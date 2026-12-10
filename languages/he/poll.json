@@ -60,5 +60,10 @@
   "total-votes-x": "סך הכול הצבעות: %1",
   "admin.create-poll": "יצירת סקר",
   "created-time": "נוצר",
-  "end-time": "מסתיים"
+  "end-time": "מסתיים",
+  "delete": "מחיקה",
+  "confirm-delete-poll": "האם למחוק את הסקר הזה? הפעולה תסיר לצמיתות את הסקר ואת כל ההצבעות בו.",
+  "poll-deleted": "הסקר נמחק.",
+  "error.invalid_poll_id": "מזהה סקר לא תקין.",
+  "error.poll_not_found": "הסקר לא נמצא."
 }
